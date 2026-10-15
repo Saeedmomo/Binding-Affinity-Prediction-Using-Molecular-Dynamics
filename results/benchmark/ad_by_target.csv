@@ -1,0 +1,9 @@
+Representation,Target,Predictions,Coverage,Mean absolute error,RMSE,Median distance over threshold
+PaDEL,ESR1,187,0.92,0.4735,0.6584,0.402
+PaDEL,MAPK1,231,0.926,0.4793,0.6615,0.498
+PaDEL,TDP1,333,0.922,0.971,1.167,0.584
+PaDEL,TP53,174,0.914,0.4831,0.7246,0.351
+Simulation-derived,ESR1,187,0.968,0.3646,0.4582,0.342
+Simulation-derived,MAPK1,231,0.909,0.3098,0.4685,0.674
+Simulation-derived,TDP1,333,0.928,0.7256,0.901,0.545
+Simulation-derived,TP53,174,0.954,0.3202,0.4545,0.42

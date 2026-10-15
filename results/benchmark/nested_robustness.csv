@@ -1,0 +1,11 @@
+worst_tie_median_md_core89,0.7522
+worst_nested_pick_md_core89,0.0835
+worst_tie_median_padel,0.487
+worst_nested_pick_padel,-0.4197
+jackknife_p_min,0.0015
+jackknife_p_max,0.0132
+jackknife_partitions_losing_significance,0
+catastrophic_fits,14 of 1440
+catastrophic_fits_representations,PaDEL
+catastrophic_fits_learners,"pca enet, pca nusvr, pca pls, pca ridge, raw nusvr, raw pls, raw ridge"
+nested_picks_that_are_catastrophic,0

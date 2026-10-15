@@ -1,0 +1,5 @@
+Representation,Partitions,Best configuration on all partitions,Leave one partition out median,Optimism,Configuration chosen most often,Partitions choosing it,Distinct configurations chosen
+Simulation-derived,10,0.7811,0.7522,0.0289,extremely randomised trees (raw),5 of 10,3
+PaDEL,10,0.5787,0.565,0.0136,"gradient boosting (raw) and XGBoost (raw), tied",5 of 10 each,2
+Simulation-derived,30,0.7755,0.7466,0.0289,extremely randomised trees (raw),15 of 30,3
+PaDEL,30,0.5748,0.5484,0.0264,"extremely randomised trees (raw) and XGBoost (raw), tied",15 of 30 each,2

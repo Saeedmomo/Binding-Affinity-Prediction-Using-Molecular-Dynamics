@@ -1,0 +1,5 @@
+Representation A,Representation B,Partitions,Partitions where A wins,Median paired difference,Mean paired difference,Corrected interval,Wilcoxon p,Corrected t,Corrected p
+Simulation-derived,PaDEL,30,30 of 30,0.271,0.304,0.075 to 0.534,0.0,2.713,0.0111
+Simulation-derived,PaDEL,10,9 of 10,0.235,0.23,-0.125 to 0.585,0.037109,1.465,0.177
+Simulation-derived,PyDescriptor,10,9 of 10,0.694,0.666,0.255 to 1.077,0.003906,3.666,0.0052
+Simulation-derived,Quantum-chemical,10,10 of 10,0.623,0.622,0.432 to 0.812,0.001953,7.4,0.0

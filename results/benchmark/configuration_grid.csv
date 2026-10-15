@@ -1,0 +1,5 @@
+Representation,Configurations,Worst configuration,Median configuration,Best configuration,Partitions
+Simulation-derived,24,0.5296,0.7093,0.7811,10
+PaDEL,24,0.2459,0.4587,0.5787,10
+Simulation-derived,24,0.5788,0.7022,0.7755,30
+PaDEL,24,0.373,0.4922,0.5748,30

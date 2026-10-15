@@ -1,0 +1,3 @@
+Representation,Predictions,Inside the domain,Coverage,R2 all,R2 inside,R2 outside,RMSE all,RMSE inside,RMSE outside,Mean absolute error inside,Mean absolute error outside,RMSE ratio outside to inside,Distance against error rank agreement,Partitions contributing
+PaDEL,925,852 of 925,0.9211,0.5504,0.5749,-1.3583,0.8865,0.8806,0.9532,0.6469,0.7596,1.082,0.087,30
+Simulation-derived,925,866 of 925,0.9362,0.7549,0.7827,0.0215,0.6545,0.6251,0.9904,0.4519,0.7746,1.584,0.11,30

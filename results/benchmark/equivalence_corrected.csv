@@ -1,0 +1,13 @@
+Representation A,Representation B,Partitions,Mean paired difference,Median paired difference,Corrected interval,Partitions where the first is higher,Corrected p,Verdict
+Simulation-derived core (89),Full corrected set (272),10,0.0088,0.0014,-0.071 to 0.089,5 of 10,0.8083,"consistent with equivalence, but not established at this sample size"
+Core plus recomputed MACCS (256),Simulation-derived core (89),10,-0.0039,0.0146,-0.099 to 0.092,6 of 10,0.9282,"consistent with equivalence, but not established at this sample size"
+Compact trajectory subset (56),Simulation-derived core (89),10,-0.0362,-0.0018,-0.188 to 0.116,4 of 10,0.6028,"consistent with equivalence, but not established at this sample size"
+Compact trajectory subset (56),Protein identity alone (4),10,0.2659,0.2436,0.059 to 0.473,10 of 10,0.0174,improvement supported by the data
+Simulation-derived core (89),Protein identity alone (4),10,0.3021,0.2847,0.100 to 0.504,10 of 10,0.0081,improvement supported by the data
+MACCS keys alone (167),Protein identity alone (4),10,-0.2815,-0.2402,-0.517 to -0.046,0 of 10,0.024,"decrease supported by the data, size below the margin"
+Simulation-derived core (89),Full corrected set (272),30,0.0028,-0.0037,-0.049 to 0.054,12 of 30,0.9135,"consistent with equivalence, but not established at this sample size"
+Core plus recomputed MACCS (256),Simulation-derived core (89),30,0.0042,0.0019,-0.015 to 0.024,18 of 30,0.6644,equivalent within the margin of practical interest
+Compact trajectory subset (56),Simulation-derived core (89),30,0.0018,0.0203,-0.089 to 0.092,17 of 30,0.968,"consistent with equivalence, but not established at this sample size"
+Compact trajectory subset (56),Protein identity alone (4),30,0.3278,0.3352,0.117 to 0.539,30 of 30,0.0035,improvement supported by the data
+Simulation-derived core (89),Protein identity alone (4),30,0.3261,0.3064,0.139 to 0.513,30 of 30,0.0013,improvement supported by the data
+MACCS keys alone (167),Protein identity alone (4),30,-0.3679,-0.3225,-0.818 to 0.082,2 of 30,0.105,"numerically lower, without statistical support"

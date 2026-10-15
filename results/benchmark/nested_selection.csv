@@ -1,0 +1,7 @@
+Representation,Partitions,Configurations,Optimistic median,Configuration chosen on all partitions,Leave one partition out median,Fully nested median,Fully nested mean,Fully nested interquartile range,Selection penalty,Distinct configurations chosen,Most frequent nested choice,Inner against held-out rank agreement,Median over the whole grid
+Simulation-derived,30,24,0.7755,raw rf,0.7466,0.7522,0.7105,0.658 to 0.818,0.0233,7,raw et on 15 of 30,0.424,0.7022
+PaDEL,30,24,0.5748,raw xgb,0.5484,0.487,0.4061,0.351 to 0.562,0.0878,9,pca knn on 9 of 30,0.206,0.4922
+Simulation-derived,10,24,0.779,raw gbr,0.7437,0.7774,0.703,0.723 to 0.801,0.0017,5,raw gbr on 3 of 10,0.453,0.6946
+PaDEL,10,24,0.567,raw gbr,0.5142,0.4681,0.4731,0.418 to 0.566,0.099,6,pca nusvr on 2 of 10,0.34,0.4687
+Quantum-chemical,10,24,0.1481,raw rf,0.1038,0.1505,0.0809,0.010 to 0.175,-0.0024,6,pca nusvr on 3 of 10,0.298,0.0156
+PyDescriptor,10,15,0.1348,pca ridge,0.0725,0.0979,0.0367,-0.062 to 0.139,0.0369,4,pca nusvr on 5 of 10,0.132,0.0432

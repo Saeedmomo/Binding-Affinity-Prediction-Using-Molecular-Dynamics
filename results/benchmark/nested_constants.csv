@@ -1,0 +1,15 @@
+nested_median_md_thirty,0.7522
+optimistic_median_md_thirty,0.7755
+selection_penalty_md_thirty,0.0233
+rank_agreement_md_thirty,0.424
+distinct_choices_md_thirty,7
+nested_median_padel_thirty,0.487
+optimistic_median_padel_thirty,0.5748
+selection_penalty_padel_thirty,0.0878
+rank_agreement_padel_thirty,0.206
+distinct_choices_padel_thirty,9
+nested_gap_thirty,0.304
+nested_interval_thirty,0.075 to 0.534
+nested_corrected_p_thirty,0.0111
+nested_corrected_t_thirty,2.713
+nested_wins_thirty,30 of 30
