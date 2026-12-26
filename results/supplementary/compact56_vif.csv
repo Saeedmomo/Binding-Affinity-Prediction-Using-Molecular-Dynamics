@@ -1,0 +1,57 @@
+Descriptor,Max |Pearson r|,Most correlated partner,Pairs with |r| >= 0.70,Pairs with |r| >= 0.90,Collinearity R2,VIF
+Potential energy,0.9998,Total energy,12,4,1.0,10798946.24
+Total energy,0.9998,Potential energy,10,4,1.0,7721508.95
+Energy with forces,0.9973,Potential energy,7,4,1.0,3007650.87
+SS charges_atoms,0.9953,Kinetic energy,7,4,1.0,1095202.86
+Kinetic energy,0.9959,Potential energy,11,4,1.0,811954.27
+water_elec,0.9784,protein_dihedral,15,8,1.0,259544.95
+water_vdw,0.9597,protein-water_elec,9,8,0.99999,167369.91
+water-metal_elec,0.9956,water-metal_vdw,5,3,0.99999,139110.31
+protein_stretch,0.9999,protein_angle,12,9,0.99999,92649.48
+protein_angle,0.9999,protein_stretch,12,9,0.99999,91307.79
+metal_elec,0.9918,water-metal_elec,7,3,0.99999,74728.17
+protein_elec,0.9835,protein_angle,12,8,0.99997,39814.66
+water-metal_vdw,0.9956,water-metal_elec,5,3,0.99996,26820.61
+protein_vdw,0.9968,protein_stretch,12,9,0.99984,6400.93
+protein-water_elec,0.9924,protein_angle,11,9,0.99981,5182.85
+protein_dihedral,0.9898,protein-water_elec,14,9,0.99973,3728.91
+protein-metal_elec,0.948,protein_elec,16,7,0.99973,3644.91
+protein-metal_angle,0.993,protein-metal_stretch,4,2,0.99912,1140.41
+Excluded volume interactions,0.3492,water-metal_vdw,0,0,0.99875,797.74
+protein-water_vdw,0.9686,protein_dihedral,17,6,0.99823,565.12
+protein-metal_stretch,0.993,protein-metal_angle,3,2,0.99636,274.65
+metal_vdw,0.9581,water-metal_vdw,3,3,0.99522,209.24
+ligand_stretch,0.7765,ligand_angle,1,0,0.98592,71.04
+protein-metal_dihedral,0.9902,protein-metal_stretch,3,2,0.98574,70.13
+protein-ligand_vdw,0.7665,protein-metal_elec,6,0,0.98161,54.37
+protein-metal_vdw,0.7952,protein_elec,3,0,0.97807,45.61
+SASA,0.7443,ligand-water_vdw,2,0,0.97557,40.94
+LEU,0.8961,MET,4,0,0.97284,36.82
+ligand-water_vdw,0.7443,SASA,1,0,0.96971,33.01
+ligand-metal_elec,0.7065,ligand-metal_vdw,1,0,0.94989,19.96
+ligand_angle,0.7765,ligand_stretch,1,0,0.94239,17.36
+PL RMSF,0.8895,PL RMSD,1,0,0.93869,16.31
+L RMSD,0.8471,L RMSF,1,0,0.93645,15.74
+PL RMSD,0.8895,PL RMSF,2,0,0.93529,15.45
+protein-ligand_elec,0.3729,ligand-metal_elec,0,0,0.93096,14.49
+MET,0.8961,LEU,1,0,0.93095,14.48
+ligand-water_elec,0.5981,ligand_elec,0,0,0.92256,12.91
+ligand_vdw,0.6909,ligand_stretch,0,0,0.9218,12.79
+ALA,0.7496,LEU,1,0,0.91935,12.4
+L RMSF,0.8471,L RMSD,1,0,0.91707,12.06
+ILE,0.4402,SASA,0,0,0.90432,10.45
+ligand_elec,0.6406,ligand_vdw,0,0,0.88849,8.97
+ligand-metal_vdw,0.7065,ligand-metal_elec,1,0,0.88765,8.9
+VAL,0.4974,protein-metal_angle,0,0,0.85006,6.67
+PHE,0.4837,ALA,0,0,0.83121,5.92
+Explained-variance-ratio-pc1,0.5992,Explained-variance-ratio-pc3,0,0,0.82407,5.68
+ARG,0.403,PHE,0,0,0.7996,4.99
+ligand_dihedral,0.6898,ligand_angle,0,0,0.79709,4.93
+TYR,0.4177,ligand_dihedral,0,0,0.78124,4.57
+ASP,0.3218,ILE,0,0,0.78081,4.56
+GLU,0.4984,ALA,0,0,0.74445,3.91
+LYS,0.4401,water_elec,0,0,0.72071,3.58
+TRP,0.4071,ligand_angle,0,0,0.68908,3.22
+Explained-variance-ratio-pc3,0.5992,Explained-variance-ratio-pc1,0,0,0.68437,3.17
+Explained-variance-ratio-pc2,0.3389,Explained-variance-ratio-pc1,0,0,0.5806,2.38
+Coulombic energy,0.3397,Explained-variance-ratio-pc1,0,0,0.55752,2.26

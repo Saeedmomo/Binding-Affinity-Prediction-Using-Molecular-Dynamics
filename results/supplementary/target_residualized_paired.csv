@@ -1,0 +1,2 @@
+Comparison,A wins,Median diff,Mean diff,NB 95% CI,NB t,NB p,Wilcoxon p
+md_compact56 vs padel (residualized skill),26 of 30,0.2561,70881260.9132,-414703288.575 to 556465810.402,0.299,0.7674,5.974e-06

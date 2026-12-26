@@ -1,0 +1,15 @@
+Representation A,Representation B,Partitions,A nested median R2,B nested median R2,A nested median RMSE,B nested median RMSE,A wins,Median paired diff,Mean paired diff,NB 95% CI,NB t,NB p,Wilcoxon p
+md_compact56,padel_plus_target,30,0.6987,0.6245,0.6677,0.8269,24 of 30,0.0794,0.1247,-0.137 to 0.387,0.973,0.3388,0.0006666
+md_core89,padel_plus_target,30,0.7522,0.6245,0.6279,0.8269,26 of 30,0.1289,0.161,-0.087 to 0.409,1.328,0.1945,3.239e-06
+md_compact56,docking_plus_target,30,0.6987,0.676,0.6677,0.743,21 of 30,0.0217,0.0294,-0.177 to 0.236,0.291,0.7727,0.1706
+md_compact56,target_indicator,30,0.6987,0.3966,0.6677,0.9827,28 of 30,0.3064,0.2892,0.028 to 0.551,2.262,0.0314,1.024e-07
+padel_plus_target,target_indicator,30,0.6245,0.3966,0.8269,0.9827,25 of 30,0.2179,0.1645,-0.186 to 0.515,0.96,0.3452,0.0001886
+padel_plus_target,padel,30,0.6245,0.487,0.8269,0.9463,27 of 30,0.1522,0.1434,-0.003 to 0.290,1.999,0.055,3.79e-06
+docking_plus_target,target_indicator,30,0.676,0.3966,0.743,0.9827,28 of 30,0.2782,0.2598,0.090 to 0.430,3.128,0.004,9.313e-09
+compact56_plus_target,md_compact56,30,0.7051,0.6987,0.6829,0.6677,15 of 30,0.0001,-0.005,-0.107 to 0.097,-0.099,0.9214,1.0
+md_compact56,compact56_no_residue44,30,0.6987,0.599,0.6677,0.8514,26 of 30,0.1142,0.147,-0.078 to 0.372,1.336,0.1921,2.08e-05
+md_compact56,compact56_no_energy27,30,0.6987,0.6868,0.6677,0.6969,17 of 30,0.0101,-0.0078,-0.158 to 0.142,-0.107,0.9154,0.6408
+compact56_no_residue44,target_indicator,30,0.599,0.3966,0.8514,0.9827,25 of 30,0.1263,0.1422,-0.133 to 0.418,1.056,0.2999,0.0003128
+compact56_residue12,target_indicator,30,0.6856,0.3966,0.7319,0.9827,29 of 30,0.2516,0.2809,0.047 to 0.515,2.458,0.0202,3.725e-09
+compact56_energy29,target_indicator,30,0.6347,0.3966,0.8437,0.9827,23 of 30,0.1474,0.102,-0.341 to 0.545,0.471,0.6411,0.001719
+compact56_low_eta2,target_indicator,30,0.6564,0.3966,0.7326,0.9827,26 of 30,0.2857,0.2325,-0.097 to 0.561,1.445,0.1592,3.453e-05

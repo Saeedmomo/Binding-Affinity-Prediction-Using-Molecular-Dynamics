@@ -1,14 +1,15 @@
-# Do descriptors of the bound complex predict ligand potency better than descriptors of the ligand?
+# Quantifying Protein–Ligand Interactions from Molecular Dynamics for Machine-Learning Potency Prediction Across Four Cancer Targets
 
 Ligand potency is almost always predicted from descriptors of the isolated molecule.
 That is a practical choice, not a physical one: potency is a property of a complex,
 and a molecule that is potent against one protein may be inactive against another,
 yet a ligand-only description assigns it one vector and therefore one prediction.
 
-This repository tests whether descriptors computed from a molecular dynamics
-trajectory of the **bound complex** predict potency better, on 122 ligand-protein
-systems across four cancer targets, under an evaluation strict enough for the answer
-to mean something.
+This repository accompanies the *Journal of Molecular Graphics and Modelling* manuscript
+benchmarking molecular dynamics (MD)-derived
+descriptors of the **bound complex** across 122 protein–ligand complexes (94 unique
+canonical structures) spanning four cancer targets (**ESR1**, **MAPK1**, **TDP1**, and
+**TP53**), under repeated structure-disjoint fully nested validation.
 
 ## The comparison
 
@@ -64,7 +65,7 @@ inner cross-validation selects none of them.
 
 The verdict rests on no single partition: removing any one of the thirty leaves the
 corrected p between 0.0015 and 0.0132, and resolving ties on the inner score in the
-least favourable direction changes nothing. This compares procedures rather than
+least favorable direction changes nothing. This compares procedures rather than
 best configurations, which is the comparison a practitioner faces.
 
 Nothing is refitted for this estimate. The inner and held-out scores of all 24
@@ -88,7 +89,7 @@ The table reports thirty partitions.
 
 Adding a verified structural fingerprint to the core is **equivalent within the
 margin** on thirty partitions, so the conclusion is **redundancy and parsimony, not
-interference**. The compact subset drops 37 per cent of the columns for a difference
+interference**. The compact subset drops 37 percent of the columns for a difference
 the data cannot resolve in either direction, which points to predictive signal being
 concentrated rather than spread evenly.
 
@@ -99,7 +100,7 @@ among the weakest, and four indicator columns beat two of the four families.
 
 For every held-out prediction, the mean Euclidean distance to the five nearest
 training compounds is computed in the space the model actually receives, after
-imputation, after the variance gate and after standardisation on that partition's
+imputation, after the variance gate and after standardization on that partition's
 training rows. The domain boundary is the 95th percentile of the training set's own
 distances, each training compound measured against the others and never against
 itself, so the threshold is fixed before any error is examined.
@@ -109,7 +110,7 @@ itself, so the threshold is fixed before any error is examined.
 | Simulation derived | **93.6 %** | 0.755 | **0.783** | 0.625 | 0.990 | **1.58** |
 | PaDEL | 92.1 % | 0.550 | 0.575 | 0.881 | 0.953 | 1.08 |
 
-Both admit close to the 95 per cent the threshold was set to admit on training
+Both admit close to the 95 percent the threshold was set to admit on training
 compounds, so a boundary drawn on the training set transfers to compounds the models
 have not seen. **The boundary is informative for the simulation-derived space and
 barely informative for PaDEL**, whose 1 444-column geometry separates predictions of
@@ -134,7 +135,7 @@ family held fixed.
 | PaDEL | 0.215 | 0.305 | 0.465 | 0.516 | 0.541 | 0.575 |
 
 **PaDEL with all 70 training systems stays below the simulation-derived set with
-21.** The ordering is not an artefact of the sample size at which the comparison is
+21.** The ordering is not an artifact of the sample size at which the comparison is
 made.
 
 Both curves are still rising where there is power to see it. Over the upper quarter
@@ -163,10 +164,10 @@ values are used, and block totals are the primary result, because the interactio
 energy block is strongly collinear and a sum over a correlated group is stable where
 the split within it is not. 925 attributions over 122 systems, 7.6 per system.
 
-- The **twelve per-residue interaction descriptors take 51 per cent** of the total
+- The **twelve per-residue interaction descriptors take 51 percent** of the total
   attribution while making up a fifth of the matrix, a threefold per-descriptor
   concentration over the interaction energy terms.
-- Within that block, **apolar amino-acid chemistry takes 81 per cent**. Leucine leads
+- Within that block, **apolar amino-acid chemistry takes 81 percent**. Leucine leads
   the whole representation at 0.261, then alanine at 0.151 and methionine at 0.089,
   all used in the direction in which more frame-averaged apolar contact raises the
   predicted potency.
@@ -177,7 +178,7 @@ the split within it is not. 925 attributions over 122 systems, 7.6 per system.
 
 **The diagnostic that governs how far this can be read.** The descriptors carrying the
 largest attributions are also the ones whose variation lies mostly between proteins
-rather than within them, 75 per cent for the leucine term and 77 per cent for
+rather than within them, 75 percent for the leucine term and 77 percent for
 methionine. A model leaning on them is partly reading protein context, which four
 indicator columns alone predict at 0.475. The descriptors whose variation is mostly
 within a target rank immediately below, glutamate among them, with the ligand angle
@@ -229,7 +230,7 @@ demonstrably reaches a protein it was not trained on. The bottom two exchange pl
 relative to the resampling ranking: a representation can rank third on interpolation
 and carry nothing to a new target.
 
-**Prioritising compounds and predicting their potencies are different problems.**
+**Prioritizing compounds and predicting their potencies are different problems.**
 This work supports the first and not the second.
 
 ## Descriptor variable lists
@@ -244,7 +245,7 @@ reduction can be checked rather than taken on trust.
 | `compact_56_variables.csv` | the 56 purely trajectory-derived columns |
 | `representation_summary.csv` | one row per representation |
 
-The 56-column subset is 89 minus 30 constant columns, minus 2 array-shape artefacts,
+The 56-column subset is 89 minus 30 constant columns, minus 2 array-shape artifacts,
 minus the docking score. **Every criterion is a property of the feature or its
 provenance; none uses the outcome**, so the subset needs no correction for selection.
 
@@ -273,7 +274,7 @@ the extraction is `src/feature_extraction/ligand_protein_interaction_forces.py`.
 
 Structural keys are computed with `src/maccs_fix.py`, which reads each molecule from
 its mol2 file, falls back through a documented parse chain for structures that resist
-full sanitisation, and verifies that the keys are identical for every pair of rows
+full sanitization, and verifies that the keys are identical for every pair of rows
 holding the same canonical structure before returning. The verified block is in
 `results/benchmark/maccs_recomputed.csv` and is the block used in every analysis
 here.
@@ -297,7 +298,28 @@ python src/nested_v7.py                # fully nested selection, from the stored
 python src/applicability_v7.py         # applicability domain, per held-out prediction
 python src/learning_curve_v7.py        # learning curves and the fitted ceiling
 python src/shap_compact56.py           # held-out attribution for the 56-column subset
+
+# Extended analyses: target-bias ablations, weight sensitivity, diversity, MD stability, equations, and figures
+python src/target_bias_and_weight_sensitivity.py   # Target-bias ablations, residualized skill, within-target CV & unweighted contact sensitivity
+python src/chemical_diversity_and_collinearity.py  # Murcko/ECFP4/MACCS chemical diversity, Compact56 VIF/collinearity, Table S1 counts & saved 30 splits
+python src/md_trajectory_stability.py              # 50 vs. 100 ns t-tests, 4-target split-half RMSD & total-energy/TDP1 repeat stability
+python src/worked_equations.py                     # Worked numerical calculations & companion CSVs for Equations 1-6 (Appendix S1)
+python src/generate_figures.py                     # Publication-quality 600 dpi multipanel PNG + vector PDF figures (Figs. 1, 8, S1-S3)
 ```
+
+## Supplementary Analyses (`results/supplementary/`, `docs/desmond_protocol/`)
+
+| Component | Repository Path | Key Findings |
+| --- | --- | --- |
+| Unweighted Contact-Count Sensitivity | `results/supplementary/unweighted_contacts_*.csv` | Setting `ε(k) = 1.0` uniformly yields identical nested `R²` (`0.7522` vs `0.7522`, NB `p = 0.740`; Compact56 `0.6987` vs `0.6987`, `p = 0.760`) and rank-invariant SHAP (`ρ = 1.0000`). |
+| Chemical & Scaffold Diversity | `results/supplementary/chemical_diversity_summary.csv`, `murcko_scaffolds.csv`, `tanimoto_similarity_stats.csv` | 39 Bemis–Murcko scaffolds (30 singletons); 52.1% anthraquinone core (100% TP53, 84.6% ESR1, 69.0% MAPK1, 25.6% TDP1); median pairwise ECFP4 `0.133`, MACCS `0.383`. |
+| Protein-Identity Bias Ablations | `results/supplementary/target_bias_ablations_*.csv` | `md_core89` (`0.752`) & `Compact56` (`0.699`) beat `PaDEL + ID` (`0.625`) on 26/30 & 24/30 splits; `residue12` (`0.686`) beats `Protein ID` (`0.397`, NB `p = 0.0202`). |
+| Target Residualization & Within-Target CV | `results/supplementary/target_residualized_*.csv`, `within_target_cv_*.csv` | Leakage-free residualized skill over target mean: `Compact56` `+0.465` (NB `p = 0.0067`, 29/30 > 0), `no_residue44` `+0.423` (`p = 0.0084`), `PaDEL` `+0.226` (Wilcoxon `p = 6.0×10⁻⁶`). Within-target TDP1 OOF `R² = 0.520` (`ρ = 0.660`). |
+| Verified MD Protocol & Stability | `docs/desmond_protocol/*.{msj,cfg}`, `results/supplementary/md_*.csv` | Schrödinger 2023-3 (`DESMOND/G 7.5.125`), `OPLS_2005`/`TIP3P`, 5-stage NPT relaxation, 50 ns NPT (300 K / 1.01325 bar); 50 vs. 100 ns `p ≥ 0.483`; split-half energy drift `≤ 0.015%`. |
+| Compact56 Collinearity & VIF | `results/supplementary/compact56_*.csv` | Condition number `κ = 1.86×10⁴`, 117 pairs `|r| ≥ 0.70`, 41/56 VIF > 10 (median `34.9`), supporting non-causal block-level SHAP interpretation. |
+| Saved 30-Partition Validation Splits | `results/supplementary/validation_splits_30.{json,csv}` | Exact train/test row and canonical-structure IDs for all 30 structure-disjoint outer partitions. |
+| Worked Equation Calculations (Appendix S1) | `results/supplementary/worked_equations/` | `WORKED_EQUATIONS_SUMMARY.md` + 8 full-precision companion CSVs verifying `pIC50`, Eqs. 1–6, 5-NN AD, and learning-curve fits. |
+| Publication Figure Generator | `src/generate_figures.py` | Regenerates all 600 dpi multipanel PNG and vector PDF figures (`Figure1_Workflow`, `Figure8_Bias_Ablation_Weights`, `FigureS1_Diversity_Reduction`, `FigureS2_Collinearity_VIF`, `FigureS3_MD_Stability`). |
 
 `src/validate_final.py` is the gate: it checks that every cell is present exactly
 once, that partitions are identical across representations, that grouped inner folds
@@ -307,7 +329,7 @@ number.
 `src/nested_v7.py` refits nothing; it reads the inner and held-out scores already
 recorded for every configuration and partition. `src/applicability_v7.py` and
 `src/learning_curve_v7.py` assert that their refits reproduce the stored held-out
-values before using them, and `src/learning_curve_v7.py --summarise-only` recomputes
+values before using them, and `src/learning_curve_v7.py --summarize-only` recomputes
 the curve, the ceiling and the verdict from the stored fits without paying for them
 again.
 

@@ -1,0 +1,4 @@
+Representation,Median skill over target mean,Mean skill,NB 95% CI skill,NB p (skill > 0),Partitions skill > 0,Median reconstructed R2,Median reconstructed RMSE,Median baseline RMSE
+md_compact56,0.465,0.459,0.137 to 0.781,0.0067,29 of 30,0.7331,0.643,0.9729
+compact56_no_residue44,0.4228,0.3817,0.106 to 0.658,0.0084,27 of 30,0.7072,0.7526,0.9729
+padel,0.2258,-70881260.4543,-556465809.952 to 414703289.044,0.7674,23 of 30,0.593,0.9094,0.9729

@@ -1,0 +1,2 @@
+n_descriptors,n_pairs,pairs_abs_r_ge_070,pairs_abs_r_ge_090,condition_number,n_vif_gt_10,n_vif_gt_100,median_vif
+56,1540,117,60,18610.88013686485,41,22,34.915

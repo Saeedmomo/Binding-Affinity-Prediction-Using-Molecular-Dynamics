@@ -1,0 +1,3 @@
+Representation A,Representation B,Partitions,A nested median R2,B nested median R2,A nested median RMSE,B nested median RMSE,A wins,Median paired diff,Mean paired diff,NB 95% CI,NB t,NB p,Wilcoxon p,Max |dR2| across 720 fits,Median |dR2| across 720 fits,Max |dRMSE| across 720 fits
+md_compact56_unweighted,md_compact56,30,0.6987,0.6987,0.6677,0.6677,0 of 30,0.0,0.0,-0.000 to 0.000,0.308,0.7604,1.0,128700.0,0.0,532.2
+md_core89_unweighted,md_core89,30,0.7522,0.7522,0.6279,0.6279,0 of 30,0.0,0.0,-0.000 to 0.000,0.336,0.7396,1.0,0.0001715,0.0,0.0002959

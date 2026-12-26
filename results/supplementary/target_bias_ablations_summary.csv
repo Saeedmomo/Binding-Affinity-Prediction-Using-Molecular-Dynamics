@@ -1,0 +1,13 @@
+Representation,Category,Nested median R2,Nested mean R2,Nested IQR R2,Nested median RMSE,Nested median MAE,Best-config median R2
+md_core89,Core benchmark,0.7522,0.7105,0.658 to 0.818,0.6279,0.4883,0.7755
+md_compact56,Core benchmark,0.6987,0.6742,0.602 to 0.798,0.6677,0.4912,0.7628
+compact56_plus_target,Target-aware control,0.7051,0.6692,0.636 to 0.785,0.6829,0.4935,0.7651
+padel_plus_target,Target-aware control,0.6245,0.5495,0.495 to 0.705,0.8269,0.6211,0.6698
+padel,Core benchmark,0.487,0.4061,0.351 to 0.562,0.9463,0.7114,0.5748
+docking_plus_target,Target-aware control,0.676,0.6448,0.638 to 0.740,0.743,0.5396,0.6946
+target_indicator,Target-identity baseline,0.3966,0.385,0.326 to 0.516,0.9827,0.6473,0.4596
+compact56_residue12,Inner-block ablation,0.6856,0.6659,0.601 to 0.746,0.7319,0.5291,0.7416
+compact56_energy29,Inner-block ablation,0.6347,0.487,0.446 to 0.700,0.8437,0.5938,0.6513
+compact56_no_residue44,Inner-block ablation,0.599,0.5272,0.454 to 0.697,0.8514,0.5783,0.6764
+compact56_no_energy27,Inner-block ablation,0.6868,0.6821,0.641 to 0.770,0.6969,0.5111,0.7538
+compact56_low_eta2,Inner-block ablation,0.6564,0.6175,0.549 to 0.764,0.7326,0.5293,0.703
